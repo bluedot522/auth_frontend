@@ -10,7 +10,7 @@ addEventListener("DOMContentLoaded", async function(){
 
 
 async function getAllSongs(userID){
-    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/playlist/" + userID)
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/playlist" + userID)
     const songs = await response.json()
 
     let html = ""
