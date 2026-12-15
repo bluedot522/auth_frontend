@@ -34,7 +34,7 @@ async function deleteSong(songID){
     const songId = songID
 
     //get the song ID of the selected song
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/delete/" + songId,{
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/delete/" + songId,{
         method: "DELETE"
     })
 
@@ -50,7 +50,7 @@ async function deleteSong(songID){
 }
 
 async function getAllSongs(){
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/songs")
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/songs")
     const songs = await response.json()
 
     let html = ""

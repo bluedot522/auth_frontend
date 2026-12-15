@@ -12,7 +12,7 @@ async function addSong(){
         genre: document.querySelector("#genre").value ? document.querySelector("#genre").value.split(",") : []
     }
 
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/songs",{
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/songs",{
         method: "POST",
         headers: {"Content-Type" : "application/json"},
         body: JSON.stringify(song)

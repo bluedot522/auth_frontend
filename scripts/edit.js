@@ -4,7 +4,7 @@ addEventListener("DOMContentLoaded", async function(){
     const urlparam = new URLSearchParams(window.location.search)
     const songID = urlparam.get('id')
     console.log(songID)
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/songs/" + songID)
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/songs/" + songID)
     if(response.ok){
         let song = await response.json()
         console.log(song)
@@ -33,7 +33,7 @@ async function updateSong() {
         genre: document.querySelector("#genre").value ? document.querySelector("#genre").value.split(",") : []
     }
 
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/songs/" + songID,{
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/songs/" + songID,{
         method: "PUT",
         headers: {"Content-Type" : "application/json"},
         body: JSON.stringify(song)

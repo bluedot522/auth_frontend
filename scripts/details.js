@@ -2,7 +2,7 @@ addEventListener("DOMContentLoaded", async function(){
     const urlparam = new URLSearchParams(window.location.search)
     const songID = urlparam.get('id')
     console.log(songID)
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/songs/" + songID)
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/songs/" + songID)
     const song = await response.json()
     console.log(song)
 
@@ -37,7 +37,7 @@ async function addSongToPlaylist() {
     const songID = urlparam.get('id')
     console.log(songID)
     const userID = localStorage.getItem("userID")
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/playlist",{
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/playlist",{
         method: "PUT",
         headers:{
             "Content-Type" : "application/json"

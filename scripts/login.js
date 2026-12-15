@@ -11,7 +11,7 @@ async function login(username, password){
     document.querySelector("#errorMsg").innerHTML = ""
 
 
-    const response = await fetch("https://auth-backend-fixx.onrender.com/api/auth",{
+    const response = await fetch("https://auth-backend-3n8f.onrender.com/api/auth",{
         method: "POST",
         headers:{
             "Content-Type" : "application/json"
